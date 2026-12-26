@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#710d0d">
+    <meta
+      name="description"
+      content="Ficha de cadastro da Federação Espírita Afro Brasileira."
+    >
+    <title>Ficha de Cadastro | FEAB</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="banner">
+        <img
+          id="banner-image"
+          src="Sem%20t%C3%ADtulo.jpeg"
+          alt="Federação Espírita Afro Brasileira — Ficha de Cadastro"
+        >
+      </header>
+
+      <form id="registration-form">
+        <section class="form-section" aria-labelledby="personal-heading">
+          <h1 id="personal-heading" class="section-heading">Dados pessoais</h1>
+          <div class="fields">
+            <div class="field">
+              <label for="nomeCompleto">Nome Completo <span class="required-mark" hidden>*</span></label>
+              <input id="nomeCompleto" name="Nome Completo" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="nomePai">Nome do Pai <span class="required-mark" hidden>*</span></label>
+              <input id="nomePai" name="Nome do Pai">
+            </div>
+            <div class="field">
+              <label for="nomeMae">Nome da Mãe <span class="required-mark" hidden>*</span></label>
+              <input id="nomeMae" name="Nome da Mãe">
+            </div>
+            <div class="field">
+              <label for="naturalidade">Naturalidade <span class="required-mark" hidden>*</span></label>
+              <input id="naturalidade" name="Naturalidade" autocomplete="address-level2">
+            </div>
+            <div class="field">
+              <label for="nacionalidade">Nacionalidade <span class="required-mark" hidden>*</span></label>
+              <input id="nacionalidade" name="Nacionalidade" autocomplete="country-name">
+            </div>
+            <div class="field field-pair">
+              <div class="field">
+                <label for="dataNascimento">Data de Nascimento <span class="required-mark" hidden>*</span></label>
+                <input id="dataNascimento" name="Data de Nascimento" type="date" autocomplete="bday">
+              </div>
+              <div class="field">
+                <label for="estadoCivil">Estado Civil <span class="required-mark" hidden>*</span></label>
+                <input id="estadoCivil" name="Estado Civil">
+              </div>
+            </div>
+            <div class="field field-pair">
+              <div class="field">
+                <label for="rg">RG <span class="required-mark" hidden>*</span></label>
+                <input id="rg" name="RG" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="cpf">CPF <span class="required-mark" hidden>*</span></label>
+                <input id="cpf" name="CPF" inputmode="numeric" autocomplete="off">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="form-section" aria-labelledby="address-heading">
+          <h2 id="address-heading" class="section-heading">Endereço</h2>
+          <div class="fields">
+            <div class="field">
+              <label for="cep">CEP <span class="required-mark" hidden>*</span></label>
+              <div class="cep-control">
+                <input
+                  id="cep"
+                  name="CEP"
+                  autocomplete="postal-code"
+                  inputmode="numeric"
+                  aria-describedby="cep-status"
+                >
+                <button id="lookup-cep" class="cep-button" type="button">Buscar CEP</button>
+              </div>
+              <p id="cep-status" class="cep-status" role="status" aria-live="polite">
+                Ao preencher os oito dígitos, o endereço será consultado automaticamente.
+              </p>
+            </div>
+            <div class="field">
+              <label for="endereco">Endereço <span class="required-mark" hidden>*</span></label>
+              <input id="endereco" name="Endereço" autocomplete="street-address">
+            </div>
+            <div class="field">
+              <label for="bairro">Bairro <span class="required-mark" hidden>*</span></label>
+              <input id="bairro" name="Bairro">
+            </div>
+            <div class="field">
+              <label for="cidade">Cidade <span class="required-mark" hidden>*</span></label>
+              <input id="cidade" name="Cidade" autocomplete="address-level2">
+            </div>
+            <div class="field">
+              <label for="estado">Estado <span class="required-mark" hidden>*</span></label>
+              <input id="estado" name="Estado" autocomplete="address-level1">
+            </div>
+            <div class="field field-pair">
+              <div class="field">
+                <label for="telefone1">Telefone 1 <span class="required-mark" hidden>*</span></label>
+                <input id="telefone1" name="Telefone 1" type="tel" autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="telefone2">Telefone 2 <span class="required-mark" hidden>*</span></label>
+                <input id="telefone2" name="Telefone 2" type="tel">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="form-section" aria-labelledby="religious-heading">
+          <h2 id="religious-heading" class="section-heading">Dados religiosos</h2>
+          <div class="fields">
+            <div class="field">
+              <label for="nomeReligioso">Nome Religioso <span class="required-mark" hidden>*</span></label>
+              <input id="nomeReligioso" name="Nome Religioso">
+            </div>
+            <div class="field">
+              <label for="nomeCentro">Nome do Centro (Ilê) <span class="required-mark" hidden>*</span></label>
+              <input id="nomeCentro" name="Nome do Centro (Ilê)">
+            </div>
+            <div class="field">
+              <label for="orixa">Nome do Seu Orixá <span class="required-mark" hidden>*</span></label>
+              <input id="orixa" name="Nome do Seu Orixá">
+            </div>
+            <div class="field">
+              <label for="exu">Nome do Seu Exu <span class="required-mark" hidden>*</span></label>
+              <input id="exu" name="Nome do Seu Exu">
+            </div>
+            <div class="field">
+              <label for="pombaGira">Nome da Sua Pomba Gira <span class="required-mark" hidden>*</span></label>
+              <input id="pombaGira" name="Nome da Sua Pomba Gira">
+            </div>
+            <div class="field">
+              <label for="nacao">Nação que Cultua <span class="required-mark" hidden>*</span></label>
+              <input id="nacao" name="Nação que Cultua">
+            </div>
+            <div class="field field-date">
+              <label for="dataIniciacao">Data de Iniciação <span class="required-mark" hidden>*</span></label>
+              <input id="dataIniciacao" name="Data de Iniciação" type="date">
+            </div>
+          </div>
+        </section>
+
+        <p class="privacy-note">
+          A página não armazena seus dados. O CEP é consultado pelo ViaCEP para
+          sugerir o endereço; ao continuar, os dados serão incluídos em uma
+          mensagem do WhatsApp para você revisar e enviar.
+        </p>
+        <button class="submit-button" type="submit">Revisar e enviar pelo WhatsApp</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+      <footer class="page-footer">Federação Espírita Afro Brasileira</footer>
+    </main>
+  </body>
+</html>
